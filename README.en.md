@@ -235,7 +235,7 @@ Report reproducible problems through [Issues](https://github.com/Minglink/wanxia
 
 ## Community
 
-- Red Team Security Discussion — QQ Group: `1139440802`
+- Red Team Security Discussion — QQ Group: `1138591034`
 - Tencent QQ Channels technical community: `pd86424753`
 
 ## License and acknowledgments
